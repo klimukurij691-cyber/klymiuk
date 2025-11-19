@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мотори мотоциклів — Все про двигуни</title>
+  <meta name="description" content="Огляд типів мотоциклетних двигунів, порівняння, поради з обслуговування та калькулятор робочого об'єму." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Мотори мотоциклів</h1>
+      <nav>
+        <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false">☰</button>
+        <ul id="main-nav" class="nav-list">>
+          <li><a href="index1.html">Техобслуговування</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container">
+        <h2>Все про мотори мотоциклів</h2>
+        <p>Типи двигунів, як вони працюють, як доглядати та прості інструменти для розрахунків.</p>
+        <a class="btn" href="#types">Дізнатися більше</a>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h3>Що таке мотоциклетний мотор?</h3>
+      <p>Мотор — це серце мотоцикла: перетворює енергію палива в механічну. Різні конструкції (рядний, V-подібний, опозитний, одно- та багатокамерні) мають свої переваги у потужності, крутному моменті, масі та охолодженні.</p>
+    </section>
+
+    <section id="types" class="container types">
+      <h3>Основні типи двигунів</h3>
+
+      <div class="filters">
+        <label for="filter-select">Фільтр по типу:</label>
+        <select id="filter-select" aria-label="Фільтр типів двигунів">
+          <option value="all">Всі</option>
+          <option value="inline">Рядний (Inline)</option>
+          <option value="v">V-подібний (V)</option>
+          <option value="boxer">Опозитний (Boxer)</option>
+          <option value="single">Одноциліндровий</option>
+        </select>
+      </div>
+
+      <div id="types-grid" class="grid">
+        <!-- Картки типів двигунів (плейсхолдери; заміни зображення на свої) -->
+        <article class="card" data-type="inline">
+          <img src="рядний мотор.jpg" alt="Рядний двигун — ілюстрація" />
+          <h4>Рядний (Inline)</h4>
+          <p>Часто зустрічається в спортивних та дорожніх мотоциклах. Компактний у ширину, відрізняється плавною роботою на високих обертах.</p>
+        </article>
+
+        <article class="card" data-type="v">
+          <img src="в подібний.jpg" alt="V-подібний двигун — ілюстрація" />
+          <h4>V-подібний (V)</h4>
+          <p>Хороша балансуваність і компактна довжина — часто використовується в круїзерах та потужних турінгах.</p>
+        </article>
+
+        <article class="card" data-type="boxer">
+          <img src="опозитний" alt="Опозитний двигун — ілюстрація" />
+          <h4>Опозитний (Boxer)</h4>
+          <p>Циліндри розташовані горизонтально врозбіж — низький центр мас,відміна потужність і відмінне охолодження.</p>
+        </article>
+
+        <article class="card" data-type="single">
+          <img src="один циліндер.webp" alt="Одноциліндровий двигун — ілюстрація" />
+          <h4>Одноциліндровий</h4>
+          <p>Простий в ремонті , легкий та економний; популярний для ендуро, міських і початкових моделей.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="compare" class="container compare">
+      <h3>Порівняння (швидкий огляд)</h3>
+      <table class="responsive-table" aria-describedby="compare">
+        <thead>
+          <tr>
+            <th>Показник</th>
+            <th>Рядний</th>
+            <th>V-подібний</th>
+            <th>Опозитний</th>
+            <th>Одноциліндровий</th>
+          </tr>
+        </thead><tbody>
+          <tr>
+            <td>Плавність</td><td>Висока</td><td>Висока</td><td>Дуже висока</td><td>Середня</td>
+          </tr>
+          <tr>
+            <td>Маса</td><td>Середня</td><td>Висока</td><td>Середня</td><td>Низька</td>
+          </tr>
+          <tr>
+            <td>Крутний момент на низах</td><td>Середній</td><td>Високий</td><td>Середній</td><td>Високий</td>
+          </tr>
+          <tr>
+            <td>Простота обслуговування</td><td>Середня</td><td>Нижча</td><td>Вища</td><td>Висока</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="maintenance" class="container maintenance">
+      <h3>Поради з техобслуговування</h3>
+      <ul>
+        <li>Регулярна заміна масла в двигуні  (див. сервісний інтервал виробника).</li>
+        <li>Перевірка і натяг ланцюга трансмісії.</li>
+        <li>Очищення та регулювання карбюратора/інжектора.</li>
+        <li>Перевірка бігунків і свічок запалювання.</li>
+        <li>Контроль системи охолодження (якщо є рідина) та рівня охолоджувальної рідини.</li>
+      </ul>
+    </section>
+
+    <section id="tools" class="container tools">
+      <h3>Інструменти</h3>
+
+      <div class="tool-card">
+        <h4>Калькулятор робочого об'єму (displacement)</h4>
+        <p>Введіть діаметр циліндра (bore, мм) та хід поршня (stroke, мм). Якщо мотор багатокамерний — помножте на кількість циліндрів.</p>
+        <form id="displacement-form" class="form-inline" aria-label="Калькулятор робочого об'єму">
+          <label>Діаметр (мм): <input type="number" id="bore" min="1" step="0.1" required></label>
+          <label>Хід (мм): <input type="number" id="stroke" min="1" step="0.1" required></label>
+          <label>Циліндрів: <input type="number" id="cylinders" min="1" step="1" value="1" required></label>
+          <button type="submit" class="btn">Розрахувати</button>
+        </form>
+        <p id="displacement-result" class="result" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h3>Галерея</h3>
+      <div class="grid">
+        <img src="рядний мотор.jpg" alt="Мотор 1" />
+        <img src="в подібний.jpg" alt="Мотор 2" />
+        <img src="один циліндер.webp" alt="Мотор 3" />
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h3>Контакт</h3>
+      <p>Маєш ідеї або хочеш додати контент? Напиши нижче:</p>
+      <form id="contact-form" class="contact-form" aria-label="Форма контакту">
+        <label>Ім'я: <input type="text" id="contact-name" required></label>
+        <label>Email: <input type="email" id="contact-email" required></label>
+        <label>Повідомлення: <textarea id="contact-message" rows="4" required></textarea></label>
+        <button type="submit" class="btn">Відправити</button>
+      </form>
+      <p id="contact-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Мотори мотоциклів</small>
+
+
+
